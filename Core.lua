@@ -232,16 +232,26 @@ end
 
 local BUSY_FRAMES = { "LootFrame", "MerchantFrame", "TradeFrame", "MailFrame", "BankFrame", "AuctionHouseFrame" }
 
+function core.IsSecret(value)
+    return issecretvalue ~= nil and issecretvalue(value)
+end
+
 function core.Busy()
     for _, name in ipairs(BUSY_FRAMES) do
         local frame = _G[name]
         if frame and frame.IsShown and frame:IsShown() then return true end
     end
-    return UnitChannelInfo and UnitChannelInfo("player") ~= nil
+    if not UnitChannelInfo then return false end
+    local channel = UnitChannelInfo("player")
+    if core.IsSecret(channel) then return true end
+    return channel ~= nil
 end
 
 function core.InCombat()
-    return InCombatLockdown() or UnitAffectingCombat("player") or false
+    if InCombatLockdown() then return true end
+    local combat = UnitAffectingCombat("player")
+    if core.IsSecret(combat) then return true end
+    return combat and true or false
 end
 
 local function pick(snapshot)
@@ -303,9 +313,6 @@ function core.Status()
     for kind, count in pairs(loot.sources) do parts[#parts + 1] = kind .. " x" .. count end
     table.sort(parts)
     core.Print("Last loot window: " .. loot.kind .. (#parts > 0 and (" (" .. table.concat(parts, ", ") .. ")") or "") .. ".")
-    for _, route in ipairs({ "timer", "input", "slash" }) do
-        core.Print("Probe " .. route .. ": " .. (core.db.probe[route] or "not tested"))
-    end
 end
 
 local events = CreateFrame("Frame")

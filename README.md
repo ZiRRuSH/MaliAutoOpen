@@ -1,5 +1,7 @@
 # 🐚 MaliAutoOpen
 
+![Version](https://img.shields.io/badge/version-0.1.1-8b6fd1) ![WoW Forever](https://img.shields.io/badge/WoW-Forever-8b6fd1) ![License: MIT](https://img.shields.io/badge/license-MIT-8b6fd1)
+
 **Tired of clam shells filling up your bags?**
 
 Kill a few murlocs and half your bags are clams, every one a task and click away from a bit of clam meat. Opening them by hand mid-grind is a chore, and leaving them means a bag full of clutter.
@@ -27,7 +29,7 @@ Install it and play. The first time a new kind of container drops from a mob, a 
 ## ⌨️ Commands
 
 *   `/mao` : open the options
-*   `/mao status` : what's waiting, and the probe results
+*   `/mao status` : what's waiting, and what the last loot window held
 *   `/mao credit` : for troubleshooting. Counts the first container in your bags as freshly looted, so you can try it without farming
 *   `/mao probe` : for troubleshooting. Checks how this game client lets an addon open a container
 
