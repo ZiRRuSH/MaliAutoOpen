@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: MaliAutoOpen
+## Notes: Opens the clams, crates and other containers you loot from mobs, one per key press or click, so they stop filling your bags. You choose which kinds.
+## Category: Inventory
+## IconTexture: Interface\AddOns\MaliAutoOpen\media\icon
+## Author: Mali
+## Version: 0.1
+## OptionalDeps: MaliFishing
+## SavedVariables: MaliAutoOpenDB
+
+MaliLite.lua
+Fonts.lua
+MaliInput.lua
+Core.lua
+Probe.lua
+Prompt.lua
+UI.lua
+Minimap.lua
