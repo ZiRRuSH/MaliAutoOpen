@@ -35,6 +35,25 @@ Install it and play. The first time a new kind of container drops from a mob, a 
 
 `/maliautoopen` works too. A line at login reminds you of `/mao`, handy if you turn the minimap button off.
 
+## 🛠️ Troubleshooting
+
+**Nothing opens?** Make sure **On key presses** or **On world clicks** is ticked in `/mao`. It also waits for combat to end and for any loot, vendor, mail, bank, auction or trade window to close, and it won't open while you're channeling, typing or holding an item on your cursor. `/mao status` shows what's waiting.
+
+**A container stayed shut?** Only loot that dropped from a mob is opened. Fishing, nodes, containers inside containers, locked boxes and anything already in your bags are left alone. If you told it to leave that kind, tick it again in the Containers menu.
+
+**Chat says the game blocked openings?** Another addon may be using that key press or click. With a container in your bags and out of combat, type `/mao probe` and leave a comment with what it says.
+
 🐛 Found a bug or something off in game? Leave a comment.
 
-Inter font © The Inter Project Authors, used under the SIL Open Font License 1.1 (see `media/Inter-OFL.txt`).
+## 💜 Credits
+
+ZiRRuSH · Mali Gnosis · Malignosis
+
+- 🔤 **[Inter](https://github.com/rsms/inter)** by The Inter Project Authors, used under the SIL Open Font License 1.1. The license ships in `media/Inter-OFL.txt`.
+- The add-on icon and the icons in `media/icons` were made for the Mali family of add-ons and fall under this add-on's MIT License.
+
+MaliAutoOpen is a fan-made add-on, not affiliated with or endorsed by Blizzard Entertainment.
+
+## 📜 License
+
+MIT License. See `LICENSE.md` for the full terms. Use it, change it, share it; just keep the copyright and license notice with it.
