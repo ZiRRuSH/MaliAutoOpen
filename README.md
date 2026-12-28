@@ -22,7 +22,7 @@ Install it and play. The first time a new kind of container drops from a mob, a 
 ## ⚙️ Options
 
 *   **On key presses** and **On world clicks:** pick which inputs open a container. With both off it still learns containers and syncs.
-*   **Sync with MaliFishing:** available when MaliFishing is installed. Tick "Sync with MaliFishing" and the containers it opens count toward the Containers data in MaliFishing's Data Browser. Mob-dropped clams are the same clams you fish up, so you get more samples for free.
+*   **Sync with MaliFishing:** on by default when MaliFishing is installed. The containers it opens count toward the Containers data in MaliFishing's Data Browser. Mob-dropped clams are the same clams you fish up, so you get more samples for free. Untick it if you'd rather keep them apart.
 *   **Show minimap button:** turn the minimap button off if you'd rather use `/mao`.
 *   **Containers:** a menu of every kind you've answered for, A to Z, with a tickbox to open or leave it. Right-click one to forget it.
 
