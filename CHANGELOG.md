@@ -1,5 +1,9 @@
 # MaliAutoOpen Changelog
 
+## 0.1.2
+- Chat messages now start with **mAutoOpen:** instead of MaliAutoOpen:, in two colors. Only the name in chat changes. The addon, its commands and its windows keep their names.
+- The minimap button's tooltip has new colors to match the other Mali addons, and the counts now read "Waiting: 3" and "Need an answer: 1".
+
 ## 0.1.1
 - `/mao status` no longer lists the early probe results. `/mao probe` is still there for troubleshooting.
 - The shared MaliInput is now version 2: if one addon's task errors, the other addons still get their turn. The newest copy loaded runs for every addon.

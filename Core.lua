@@ -15,7 +15,7 @@ local blockedRun, lastWarning = 0, -math.huge
 local loot = { kind = "none", ids = {}, sources = {} }
 
 function core.Print(message)
-    print("|cffb06cffMaliAutoOpen:|r " .. message)
+    print("|cffd6cdf2m|r|cffb06cffAutoOpen:|r " .. message)
 end
 
 local function bagCount()

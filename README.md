@@ -1,6 +1,6 @@
 # 🐚 MaliAutoOpen
 
-![Version](https://img.shields.io/badge/version-0.1.1-8a4fd0) ![WoW Forever](https://img.shields.io/badge/WoW-Forever-4a2a5e) ![License: MIT](https://img.shields.io/badge/license-MIT-1f7a45)
+![Version](https://img.shields.io/badge/version-0.1.2-8a4fd0) ![WoW Forever](https://img.shields.io/badge/WoW-Forever-4a2a5e) ![License: MIT](https://img.shields.io/badge/license-MIT-1f7a45)
 
 **Tired of clam shells filling up your bags?**
 
@@ -10,7 +10,7 @@ MaliAutoOpen opens them for you, along with any other lootable containers you ge
 
 ## ⚡ Setup is easy
 
-Install it and play. The first time a new kind of container drops from a mob, a small window asks whether to open those automatically. Say yes, and from then on they're opened on your next key press or click in the world. `/mao` opens the options if you prefer to disable the minimap icon.
+Install it and play. The first time a new kind of container drops from a mob, a small window asks whether to open those automatically. Say yes, and from then on they're opened on your next key press or click in the world. **/mao** opens the options if you prefer to disable the minimap icon.
 
 ## 🐚 What it does
 
@@ -23,37 +23,32 @@ Install it and play. The first time a new kind of container drops from a mob, a 
 
 *   **On key presses** and **On world clicks:** pick which inputs open a container. With both off it still learns containers and syncs.
 *   **Sync with MaliFishing:** on by default when MaliFishing is installed. The containers it opens count toward the Containers data in MaliFishing's Data Browser. Mob-dropped clams are the same clams you fish up, so you get more samples for free. Untick it if you'd rather keep them apart.
-*   **Show minimap button:** turn the minimap button off if you'd rather use `/mao`.
+*   **Show minimap button:** turn the minimap button off if you'd rather use **/mao**.
 *   **Containers:** a menu of every kind you've answered for, A to Z, with a tickbox to open or leave it. Right-click one to forget it.
 
 ## ⌨️ Commands
 
-*   `/mao` : open the options
-*   `/mao status` : what's waiting, and what the last loot window held
-*   `/mao credit` : for troubleshooting. Counts the first container in your bags as freshly looted, so you can try it without farming
-*   `/mao probe` : for troubleshooting. Checks how this game client lets an addon open a container
+*   **/mao** : open the options
+*   **/mao status** : what's waiting, and what the last loot window held
+*   **/mao credit** : for troubleshooting. Counts the first container in your bags as freshly looted, so you can try it without farming
+*   **/mao probe** : for troubleshooting. Checks how this game client lets an addon open a container
 
-`/maliautoopen` works too. A line at login reminds you of `/mao`, handy if you turn the minimap button off.
+**Minimap button:** left-click for the options, drag to move it.
 
-## 🛠️ Troubleshooting
+**/maliautoopen** works too. A line at login reminds you of **/mao**, handy if you turn the minimap button off.
 
-**Nothing opens?** Make sure **On key presses** or **On world clicks** is ticked in `/mao`. It also waits for combat to end and for any loot, vendor, mail, bank, auction or trade window to close, and it won't open while you're channeling, typing or holding an item on your cursor. `/mao status` shows what's waiting.
+🐛 Found a bug or something off in game? [Leave a comment](https://www.curseforge.com/wow/addons/maliautoopen/comments).
 
-**A container stayed shut?** Only loot that dropped from a mob is opened. Fishing, nodes, containers inside containers, locked boxes and anything already in your bags are left alone. If you told it to leave that kind, tick it again in the Containers menu.
+💜 Part of the **Mali family** of addons for WoW Forever, alongside [Mali Music Player](https://www.curseforge.com/wow/addons/malimusicplayer), [Mali Fishing](https://www.curseforge.com/wow/addons/malifishing), [Mali's Tavern](https://www.curseforge.com/wow/addons/malitavern) and [Mali Shards](https://www.curseforge.com/wow/addons/malishards).
 
-**Chat says the game blocked openings?** Another addon may be using that key press or click. With a container in your bags and out of combat, type `/mao probe` and leave a comment with what it says.
+## 🙏 Thanks
 
-🐛 Found a bug or something off in game? Leave a comment.
+- 🔤 **[The Inter typeface](https://rsms.me/inter/)**, by Rasmus Andersson.
 
-## 💜 Credits
-
-ZiRRuSH · Mali Gnosis · Malignosis
-
-- 🔤 **[Inter](https://github.com/rsms/inter)** by The Inter Project Authors, used under the SIL Open Font License 1.1. The license ships in `media/Inter-OFL.txt`.
-- The add-on icon and the icons in `media/icons` were made for the Mali family of add-ons and fall under this add-on's MIT License.
+The typeface is under the [SIL Open Font License](https://openfontlicense.org/).
 
 MaliAutoOpen is a fan-made add-on, not affiliated with or endorsed by Blizzard Entertainment.
 
-## 📜 License
+## 🔓 Open source
 
-MIT License. See `LICENSE.md` for the full terms. Use it, change it, share it; just keep the copyright and license notice with it.
+MaliAutoOpen is open source under the MIT license. If you're making an addon of your own, you're welcome to learn from the code or build on it. If you do, a nod in my direction is always appreciated.

@@ -4,6 +4,14 @@ ns.minimap = minimap
 
 local button
 
+local function info(label, value)
+    GameTooltip:AddLine("|cffd08fb0" .. label .. ":|r |cfff2b48c" .. value .. "|r", 1, 1, 1)
+end
+
+local function tip(click, does)
+    GameTooltip:AddLine("|cff8787ed" .. click .. "|r|cffd6cdf2: " .. does .. "|r", 1, 1, 1)
+end
+
 local function place()
     local angle = ns.core.db.angle
     button:ClearAllPoints()
@@ -40,13 +48,11 @@ function minimap.Setup()
     button:SetScript("OnEnter", function(self)
         GameTooltip:SetOwner(self, "ANCHOR_LEFT")
         GameTooltip:AddLine("MaliAutoOpen")
-        GameTooltip:AddLine(ns.core.Pending() .. " waiting", 1, 1, 1)
+        info("Waiting", ns.core.Pending())
         local unanswered = ns.core.Unanswered()
-        if unanswered > 0 then
-            GameTooltip:AddLine(unanswered .. " need an answer", 1, 1, 1)
-        end
-        GameTooltip:AddLine("|cffb898eeLeft-click|r: options", 1, 1, 1)
-        GameTooltip:AddLine("|cffb898eeDrag|r: move", 1, 1, 1)
+        if unanswered > 0 then info("Need an answer", unanswered) end
+        tip("Left-click", "options")
+        tip("Drag", "move")
         GameTooltip:Show()
     end)
     button:SetScript("OnLeave", function() GameTooltip:Hide() end)

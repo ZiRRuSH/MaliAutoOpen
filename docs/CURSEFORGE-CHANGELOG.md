@@ -1,3 +1,11 @@
+## MaliAutoOpen 0.1.2
+
+### Changed
+- **Shorter name in chat:** MaliAutoOpen's messages now start with **mAutoOpen:**, in two colors. Only the name in chat changes. The addon, its commands and its windows keep their names.
+- **Minimap tooltip:** new colors to match the other Mali addons, and the counts now read "Waiting: 3" and "Need an answer: 1".
+
+Found a bug or something off in game? Leave a comment.
+
 ## MaliAutoOpen 0.1.1
 
 ### Changed
